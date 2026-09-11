@@ -4,7 +4,7 @@ Season 21 Apex, on community servers. Unofficial. You need Apex in your EA libra
 
 [Play](https://r5flowstate.org/getting-started/) · [Launcher](https://github.com/R5Flowstate/launcher/releases/latest) · [Discord](https://r5flowstate.org/discord) · [Credits](https://r5flowstate.org/credits/)
 
-The launcher installs the game, updates it, lists servers, and starts local sessions. Game files go in a folder you pick. They never live inside the launcher.
+The launcher installs the game, updates it, lists servers, and starts local sessions.
 
 ## Tools
 
