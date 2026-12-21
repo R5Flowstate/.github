@@ -1,12 +1,12 @@
 # R5Flowstate
 
-Season 21 Apex, on community servers. Unofficial. You need Apex in your EA library.
+Season 30 and Season 21 Apex, on community servers. Unofficial. You need Apex in your EA library.
 
-[Play](https://r5flowstate.org/getting-started/) · [Launcher](https://github.com/R5Flowstate/launcher/releases/latest) · [Discord](https://r5flowstate.org/discord) · [Credits](https://r5flowstate.org/credits/)
+[Play](https://r5flowstate.org/getting-started/) - [Launcher](https://github.com/R5Flowstate/launcher/releases/latest) - [Discord](https://r5flowstate.org/discord) - [Credits](https://r5flowstate.org/credits/)
 
-The launcher installs the game, updates it, lists servers, and starts local sessions. The client is Season 21. Dedicated servers run the Season 3 server build. Both read the same platform scripts.
+The launcher installs the game, updates it, lists servers, and starts local sessions. The default build is Season 30; Season 21 stays selectable in Settings.
 
-## The game
+## The game (Season 21 source)
 
 | Repo | What | License |
 |---|---|---|
@@ -24,20 +24,20 @@ Extract, convert, pack. Same pipeline that ships the maps.
 rsx  -->  rmdlconv / R5-AnimConv / bspconv  -->  RePak  -->  game
 r5ed -->  maps
 SERE -->  ui_fs
-melee-modding --> heirloom mod
+melee-modding -->  heirloom mod
 ```
 
 | Repo | What | License |
 |---|---|---|
 | [launcher](https://github.com/R5Flowstate/launcher) | Install, update, server browser, local play | MIT |
-| [rsx](https://github.com/R5Flowstate/rsx) | Extract and view rpaks, models, banks | AGPL-3.0 |
-| [rmdlconv](https://github.com/R5Flowstate/rmdlconv) | Models to S21 client and S3 dedi | GPL-3.0 |
-| [R5-AnimConv](https://github.com/R5Flowstate/R5-AnimConv) | Rigs and sequences, same two targets | GPL-3.0 |
-| [bspconv](https://github.com/R5Flowstate/bspconv) | Maps to S21 client v51 and S3 dedi v47 | AGPL-3.0 |
-| [r5ed](https://github.com/R5Flowstate/r5ed) | Map editor and rBSP compiler | AGPL-3.0 |
-| [RePak](https://github.com/R5Flowstate/RePak) | Build S21 and dedi rpaks | MIT |
+| [rsx](https://github.com/R5Flowstate/rsx) | Extract and view rpaks, models, banks (S21-S31) | AGPL-3.0 |
+| [rmdlconv](https://github.com/R5Flowstate/rmdlconv) | Models to S21 and S30 clients, S3 dedi | GPL-3.0 |
+| [R5-AnimConv](https://github.com/R5Flowstate/R5-AnimConv) | Rigs and sequences to S21 and S30 clients, S3 dedi | GPL-3.0 |
+| [bspconv](https://github.com/R5Flowstate/bspconv) | Maps to S21 client v51 and S3 dedi v47; S30 v52 input | AGPL-3.0 |
+| [r5ed](https://github.com/R5Flowstate/r5ed) | Map editor and rBSP compiler (S21 and S30 maps) | AGPL-3.0 |
+| [RePak](https://github.com/R5Flowstate/RePak) | Build S21, S30 and dedi rpaks | MIT |
 | [melee-modding](https://github.com/R5Flowstate/melee-modding) | Blender mesh to an installable heirloom mod | MIT |
-| [SERE](https://github.com/R5Flowstate/SERE) | RUI node editor | AGPL-3.0 |
+| [SERE](https://github.com/R5Flowstate/SERE) | RUI node editor (S21 and S30 export) | AGPL-3.0 |
 | [ui_fs](https://github.com/R5Flowstate/ui_fs) | Custom RUI pak and module | AGPL-3.0 |
 
 Each repo keeps its upstream license. Issues and pull requests go to the repo they concern.
