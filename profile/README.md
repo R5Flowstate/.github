@@ -6,15 +6,21 @@ Season 30 and Season 21 Apex, on community servers. Unofficial. You need Apex in
 
 The launcher installs the game, updates it, lists servers, and starts local sessions. The default build is Season 30; Season 21 stays selectable in Settings.
 
-## The game (Season 21 source)
+## The game
 
 | Repo | What | License |
 |---|---|---|
-| [s21-r5sdk](https://github.com/R5Flowstate/s21-r5sdk) | SDK. Builds `client.dll` and `server.dll` | Source SDK |
-| [s21-platform](https://github.com/R5Flowstate/s21-platform) | Scripts, menus, datatables, cfg, localization | AGPL-3.0 |
-| [s21-paks](https://github.com/R5Flowstate/s21-paks) | Repak manifests and build lists for client and dedi paks | MIT |
+| [r5f-sdk](https://github.com/R5Flowstate/r5f-sdk) | The SDK: Season 30 and Season 21 clients, and the dedicated server | Source SDK |
+| [r5f-scripts](https://github.com/R5Flowstate/r5f-scripts) | Season 30 scripts, menus, datatables, cfg, localization | AGPL-3.0 |
+| [s21-paks](https://github.com/R5Flowstate/s21-paks) | Season 21 only: Repak manifests and build lists for client and dedi paks | MIT |
 
-`s21-r5sdk` keeps the Valve Source SDK terms. See its NOTICE. The MIT grant in `s21-paks` covers the recipes and the assets written for this project. Converted game files in that repo stay with Electronic Arts and Respawn.
+`r5f-sdk` keeps the Valve Source SDK terms. See its NOTICE. The MIT grant in `s21-paks` covers the recipes and the assets written for this project. Converted game files in that repo stay with Electronic Arts and Respawn.
+
+## Make mods
+
+| Repo | What | License |
+|---|---|---|
+| [modding-kit](https://github.com/R5Flowstate/modding-kit) | Everything you need to make a mod. [Read the guide](https://r5flowstate.org/tools/mod-guide/) | MIT |
 
 ## Tools
 
