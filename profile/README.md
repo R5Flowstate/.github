@@ -1,10 +1,11 @@
 # R5Flowstate
 
-Season 30 and Season 21 Apex, on community servers. Unofficial. You need Apex in your EA library.
+Development kit for modern Apex Legends. Supporting S21+ builds.
+You need Apex in your EA library.
 
 [Play](https://r5flowstate.org/getting-started/) - [Launcher](https://github.com/R5Flowstate/launcher/releases/latest) - [Discord](https://r5flowstate.org/discord) - [Credits](https://r5flowstate.org/credits/)
 
-The launcher installs the game, updates it, lists servers, and starts local sessions. The default build is Season 30; Season 21 stays selectable in Settings.
+The launcher installs the game, updates it, lists servers, and starts local sessions.
 
 ## The game
 
